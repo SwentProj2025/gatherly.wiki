@@ -5,6 +5,9 @@ This wiki page will detail all the keywords used for Pull Requests, Commits, alo
 ## Commits
 This project will use the [Conventional Commits specification](https://www.conventionalcommits.org/en/v1.0.0/).
 
+## Branch Naming Convention
+We follow a basic `<type>/<issue-number>-<description>` format (e.g. feat/42-login-form). You can find a short description of the convention [here](https://conventional-branch.github.io/).
+
 ## Code Reviews
 Comments on individual lines of code in PR Reviews must be prefixed by either of the following codewords:
 - "Nitpick:" (for small changes that could improve readability, or aid in following best practices)
