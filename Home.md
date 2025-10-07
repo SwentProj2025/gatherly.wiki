@@ -15,3 +15,5 @@ Comments on individual lines of code in PR Reviews must be prefixed by either of
 - "Suggestion:" (to indicate a necessary code change)
 - "Nice:" (to compliment the contributor)
 
+## Project Board
+Track our progress on the [Scrum Board](https://github.com/orgs/SwentProj2025/projects/2/views/1)
