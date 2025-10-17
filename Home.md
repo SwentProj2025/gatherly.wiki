@@ -23,3 +23,7 @@ Track our progress on the [Scrum Board](https://github.com/orgs/SwentProj2025/pr
 <img width="1716" height="700" alt="Capture d'écran 2025-10-17 081328" src="https://github.com/user-attachments/assets/15a8a866-d61c-4130-8875-dee1d294c3cd" />
 <img width="1403" height="709" alt="Capture d'écran 2025-10-17 081340" src="https://github.com/user-attachments/assets/dd3db96d-9710-4bcc-b3a7-437b44fc6ff6" />
 
+## Figma
+
+What our project will look like on [Figma](https://www.figma.com/design/r6cSnRZ0u299VjuomSp6Dw/Gatherly-SWENT-App?t=k9NzsUo8Q0BkT3uX-0)
+
