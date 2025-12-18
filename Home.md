@@ -20,11 +20,8 @@ Track our progress on the [Scrum Board](https://github.com/orgs/SwentProj2025/pr
 
 ## Architecture diagram
 You can view it directly from our [Figma](https://www.figma.com/board/6CXvG3lQD4IcC6CdOl8FhS/Architecture-diagram?node-id=0-1&t=CaMx8Hy4mdkjLMqn-1)
-<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/d2d57df0-235b-4045-b775-245fd659ee11" />
-<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/9334ed16-da70-4f18-9014-bcdd58ec9a47" />
-<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/a64b6bbd-ee42-4624-afc1-313a128665b4" />
 
-
+<img width="10464" height="1554" alt="Architecture diagram" src="https://github.com/user-attachments/assets/deed1fc0-ae90-4cea-ad59-5304b5f97971" />
 
 ## Figma
 
